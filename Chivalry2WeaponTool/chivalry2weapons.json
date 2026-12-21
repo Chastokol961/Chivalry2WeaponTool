@@ -1,0 +1,482 @@
+[
+  {
+    "name": "Sword",
+    "damageType": "Cut",
+    "attacks": {
+      "slash": {
+        "range": 184,
+        "altRange": 187,
+        "lightDamage": 40,
+        "heavyDamage": 60
+      },
+      "overhead": {
+        "range": 179,
+        "altRange": 184,
+        "lightDamage": 50,
+        "heavyDamage": 65
+      },
+      "stab": {
+        "range": 204,
+        "altRange": 210,
+        "lightDamage": 45,
+        "heavyDamage": 60
+      }
+    }
+  },
+  {
+    "name": "Short Sword",
+    "damageType": "Cut",
+    "attacks": {
+      "slash": {
+        "range": 175,
+        "altRange": 178,
+        "lightDamage": 35,
+        "heavyDamage": 50
+      },
+      "overhead": {
+        "range": 170,
+        "altRange": 176,
+        "lightDamage": 40,
+        "heavyDamage": 55
+      },
+      "stab": {
+        "range": 195,
+        "altRange": 201,
+        "lightDamage": 40,
+        "heavyDamage": 55
+      }
+    }
+  },
+  {
+    "name": "Longsword",
+    "damageType": "Cut",
+    "attacks": {
+      "slash": {
+        "range": 196,
+        "altRange": 191,
+        "lightDamage": 40,
+        "heavyDamage": 60
+      },
+      "overhead": {
+        "range": 186,
+        "altRange": 200,
+        "lightDamage": 50,
+        "heavyDamage": 70
+      },
+      "stab": {
+        "range": 206,
+        "altRange": 209,
+        "lightDamage": 55,
+        "heavyDamage": 65
+      }
+    }
+  },
+  {
+    "name": "Greatsword",
+    "damageType": "Cut",
+    "attacks": {
+      "slash": {
+        "range": 234,
+        "altRange": 208,
+        "lightDamage": 50,
+        "heavyDamage": 70
+      },
+      "overhead": {
+        "range": 214,
+        "altRange": 228,
+        "lightDamage": 70,
+        "heavyDamage": 90
+      },
+      "stab": {
+        "range": 205,
+        "altRange": 214,
+        "lightDamage": 50,
+        "heavyDamage": 70
+      }
+    }
+  },
+  {
+    "name": "Highland Sword",
+    "damageType": "Cut",
+    "attacks": {
+      "slash": {
+        "range": 229,
+        "altRange": 227,
+        "lightDamage": 55,
+        "heavyDamage": 75
+      },
+      "overhead": {
+        "range": 215,
+        "altRange": 230,
+        "lightDamage": 70,
+        "heavyDamage": 100
+      },
+      "stab": {
+        "range": 203,
+        "altRange": 197,
+        "lightDamage": 45,
+        "heavyDamage": 65
+      }
+    }
+  },
+  {
+    "name": "Heavy Cavalry Sword",
+    "damageType": "Cut",
+    "attacks": {
+      "slash": {
+        "range": 199,
+        "altRange": 192,
+        "lightDamage": 45,
+        "heavyDamage": 60
+      },
+      "overhead": {
+        "range": 195,
+        "altRange": 202,
+        "lightDamage": 50,
+        "heavyDamage": 65
+      },
+      "stab": {
+        "range": 222,
+        "altRange": 229,
+        "lightDamage": 40,
+        "heavyDamage": 55
+      }
+    }
+  },
+  {
+    "name": "Messer",
+    "damageType": "Cut",
+    "attacks": {
+      "slash": {
+        "range": 206,
+        "altRange": 201,
+        "lightDamage": 55,
+        "heavyDamage": 70
+      },
+      "overhead": {
+        "range": 199,
+        "altRange": 210,
+        "lightDamage": 70,
+        "heavyDamage": 80
+      },
+      "stab": {
+        "range": 217,
+        "altRange": 219,
+        "lightDamage": 40,
+        "heavyDamage": 55
+      }
+    }
+  },
+  {
+    "name": "Axe",
+    "damageType": "Chop",
+    "attacks": {
+      "slash": {
+        "range": 154,
+        "altRange": 160,
+        "lightDamage": 50,
+        "heavyDamage": 65
+      },
+      "overhead": {
+        "range": 148,
+        "altRange": 159,
+        "lightDamage": 55,
+        "heavyDamage": 65
+      },
+      "stab": {
+        "range": 175,
+        "altRange": 182,
+        "lightDamage": 35,
+        "heavyDamage": 50
+      }
+    }
+  },
+  {
+    "name": "Battle Axe",
+    "damageType": "Chop",
+    "attacks": {
+      "slash": {
+        "range": 182,
+        "altRange": 182,
+        "lightDamage": 55,
+        "heavyDamage": 75
+      },
+      "overhead": {
+        "range": 179,
+        "altRange": 167,
+        "lightDamage": 65,
+        "heavyDamage": 85
+      },
+      "stab": {
+        "range": 170,
+        "altRange": 166,
+        "lightDamage": 40,
+        "heavyDamage": 60
+      }
+    }
+  },
+  {
+    "name": "Dane Axe",
+    "damageType": "Chop",
+    "attacks": {
+      "slash": {
+        "range": 190,
+        "altRange": 188,
+        "lightDamage": 50,
+        "heavyDamage": 70
+      },
+      "overhead": {
+        "range": 182,
+        "altRange": 174,
+        "lightDamage": 60,
+        "heavyDamage": 80
+      },
+      "stab": {
+        "range": 179,
+        "altRange": 176,
+        "lightDamage": 40,
+        "heavyDamage": 60
+      }
+    }
+  },
+  {
+    "name": "Executioners Axe",
+    "damageType": "Chop",
+    "attacks": {
+      "slash": {
+        "range": 220,
+        "altRange": 218,
+        "lightDamage": 45,
+        "heavyDamage": 70
+      },
+      "overhead": {
+        "range": 204,
+        "altRange": 204,
+        "lightDamage": 60,
+        "heavyDamage": 70
+      },
+      "stab": {
+        "range": 210,
+        "altRange": 207,
+        "lightDamage": 30,
+        "heavyDamage": 50
+      }
+    }
+  },
+  {
+    "name": "Pole Axe",
+    "damageType": "Chop",
+    "attacks": {
+      "slash": {
+        "range": 209,
+        "altRange": 180,
+        "lightDamage": 45,
+        "heavyDamage": 60
+      },
+      "overhead": {
+        "range": 220,
+        "altRange": 224,
+        "lightDamage": 50,
+        "heavyDamage": 70
+      },
+      "stab": {
+        "range": 214,
+        "altRange": 222,
+        "lightDamage": 50,
+        "heavyDamage": 70
+      }
+    }
+  },
+  {
+    "name": "War Axe",
+    "damageType": "Chop",
+    "attacks": {
+      "slash": {
+        "range": 201,
+        "altRange": 199,
+        "lightDamage": 50,
+        "heavyDamage": 70
+      },
+      "overhead": {
+        "range": 192,
+        "altRange": 185,
+        "lightDamage": 60,
+        "heavyDamage": 80
+      },
+      "stab": {
+        "range": 191,
+        "altRange": 188,
+        "lightDamage": 35,
+        "heavyDamage": 55
+      }
+    }
+  },
+  {
+    "name": "Polehammer",
+    "damageType": "Blunt",
+    "attacks": {
+      "slash": {
+        "range": 218,
+        "altRange": 191,
+        "lightDamage": 45,
+        "heavyDamage": 60
+      },
+      "overhead": {
+        "range": 231,
+        "altRange": 233,
+        "lightDamage": 50,
+        "heavyDamage": 70
+      },
+      "stab": {
+        "range": 225,
+        "altRange": 233,
+        "lightDamage": 40,
+        "heavyDamage": 60
+      }
+    }
+  },
+  {
+    "name": "Halberd",
+    "damageType": "Chop",
+    "attacks": {
+      "slash": {
+        "range": 241,
+        "altRange": 213,
+        "lightDamage": 45,
+        "heavyDamage": 60
+      },
+      "overhead": {
+        "range": 255,
+        "altRange": 257,
+        "lightDamage": 55,
+        "heavyDamage": 70
+      },
+      "stab": {
+        "range": 249,
+        "altRange": 257,
+        "lightDamage": 55,
+        "heavyDamage": 70
+      }
+    }
+  },
+  {
+    "name": "Maul",
+    "damageType": "Blunt",
+    "attacks": {
+      "slash": {
+        "range": 186,
+        "altRange": 185,
+        "lightDamage": 50,
+        "heavyDamage": 70
+      },
+      "overhead": {
+        "range": 181,
+        "altRange": 171,
+        "lightDamage": 60,
+        "heavyDamage": 80
+      },
+      "stab": {
+        "range": 176,
+        "altRange": 173,
+        "lightDamage": 30,
+        "heavyDamage": 40
+      }
+    }
+  },
+  {
+    "name": "Heavy Mace",
+    "damageType": "Blunt",
+    "attacks": {
+      "slash": {
+        "range": 206,
+        "altRange": 205,
+        "lightDamage": 40,
+        "heavyDamage": 60
+      },
+      "overhead": {
+        "range": 198,
+        "altRange": 191,
+        "lightDamage": 50,
+        "heavyDamage": 70
+      },
+      "stab": {
+        "range": 197,
+        "altRange": 194,
+        "lightDamage": 40,
+        "heavyDamage": 60
+      }
+    }
+  },
+  {
+    "name": "Morning Star",
+    "damageType": "Blunt",
+    "attacks": {
+      "slash": {
+        "range": 167,
+        "altRange": 172,
+        "lightDamage": 40,
+        "heavyDamage": 55
+      },
+      "overhead": {
+        "range": 164,
+        "altRange": 170,
+        "lightDamage": 40,
+        "heavyDamage": 60
+      },
+      "stab": {
+        "range": 188,
+        "altRange": 194,
+        "lightDamage": 35,
+        "heavyDamage": 45
+      }
+    }
+  },
+  {
+    "name": "Warhammer",
+    "damageType": "Blunt",
+    "attacks": {
+      "slash": {
+        "range": 155,
+        "altRange": 161,
+        "lightDamage": 45,
+        "heavyDamage": 65
+      },
+      "overhead": {
+        "range": 149,
+        "altRange": 160,
+        "lightDamage": 50,
+        "heavyDamage": 70
+      },
+      "stab": {
+        "range": 176,
+        "altRange": 183,
+        "lightDamage": 30,
+        "heavyDamage": 45
+      }
+    }
+  },
+  {
+    "name": "Two Handed Hammer",
+    "damageType": "Blunt",
+    "attacks": {
+      "slash": {
+        "range": 204,
+        "altRange": 202,
+        "lightDamage": 40,
+        "heavyDamage": 60
+      },
+      "overhead": {
+        "range": 195,
+        "altRange": 189,
+        "lightDamage": 50,
+        "heavyDamage": 70
+      },
+      "stab": {
+        "range": 195,
+        "altRange": 191,
+        "lightDamage": 35,
+        "heavyDamage": 55
+      }
+    }
+  }
+]

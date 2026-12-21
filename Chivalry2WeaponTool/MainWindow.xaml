@@ -1,11 +1,166 @@
 ﻿<Window x:Class="Chivalry2WeaponTool.MainWindow"
         xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
-        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
-        xmlns:local="clr-namespace:Chivalry2WeaponTool"
-        mc:Ignorable="d"
-        Title="MainWindow" Height="1080" Width="1920">
-    <Grid>
+        Title="Chivalry 2"
+        Height="1080"
+        Width="1920"
+        FontFamily="Volkhov"
+        FontSize="20">
+
+    <Window.Resources>
+        <Style x:Key="SelectionButtonStyle" TargetType="CheckBox">
+            <Setter Property="Height" Value="48"/>
+            <Setter Property="Margin" Value="0,3"/>
+            <Setter Property="HorizontalAlignment" Value="Stretch"/>
+
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="CheckBox">
+                        <Border x:Name="ButtonBorder"
+                                Background="{DynamicResource {x:Static SystemColors.ControlBrushKey}}"
+                                BorderBrush="Gray"
+                                BorderThickness="1"
+                                Padding="12,0">
+                            <Grid>
+                                <ContentPresenter VerticalAlignment="Center"
+                                                  Margin="0,0,32,0"/>
+
+                                <TextBlock x:Name="CheckMark"
+                                           Text="✓"
+                                           FontSize="26"
+                                           FontWeight="Bold"
+                                           HorizontalAlignment="Right"
+                                           VerticalAlignment="Center"
+                                           Visibility="Collapsed"/>
+                            </Grid>
+                        </Border>
+
+                        <ControlTemplate.Triggers>
+                            <Trigger Property="IsChecked" Value="True">
+                                <Setter TargetName="CheckMark"
+                                        Property="Visibility"
+                                        Value="Visible"/>
+                            </Trigger>
+
+                            <Trigger Property="IsMouseOver" Value="True">
+                                <Setter TargetName="ButtonBorder"
+                                        Property="BorderBrush"
+                                        Value="Black"/>
+                            </Trigger>
+                        </ControlTemplate.Triggers>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+
+        <Style TargetType="ListBoxItem">
+            <Setter Property="HorizontalContentAlignment" Value="Stretch"/>
+            <Setter Property="Padding" Value="0"/>
+        </Style>
+    </Window.Resources>
+
+    <Grid Margin="12">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="2*"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+
+        <!-- ЛЕВАЯ ЧАСТЬ ЭКРАНА -->
+        <Grid Grid.Column="0" Margin="0,0,12,0">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="*"/>
+            </Grid.RowDefinitions>
+
+            <TextBlock Grid.Row="0"
+                       Text="Weapons"
+                       FontWeight="Bold"
+                       FontSize="40"
+                       FontFamily="Volkhov"
+                       HorizontalAlignment="Center"
+                       Margin="0,0,0,8"/>
+
+            <TextBox x:Name="WeaponSearchBox"
+                     Grid.Row="1"
+                     Padding="6"
+                     Margin="0,0,0,8"
+                     ToolTip="Поиск оружия"
+                     TextChanged="WeaponSearchBox_TextChanged"/>
+
+            <ListBox x:Name="WeaponListBox"
+                     Grid.Row="2"
+                     HorizontalContentAlignment="Stretch"
+                     ScrollViewer.HorizontalScrollBarVisibility="Disabled"
+                     ScrollViewer.VerticalScrollBarVisibility="Auto"/>
+        </Grid>
+
+        <!-- ЦЕНТР ЭКРАНА -->
+        <Grid Grid.Column="1">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="*"/>
+                <RowDefinition Height="15*"/>
+            </Grid.RowDefinitions>
+
+            <StackPanel Grid.Row="0"
+                        Orientation="Horizontal"
+                        HorizontalAlignment="Center"
+                        Margin="0,0,0,12">
+
+                <TextBlock Text="Target:"
+                           FontSize="40"
+                           FontWeight="Bold"
+                           VerticalAlignment="Center"
+                           Margin="0,0,8,0"/>
+
+                <ComboBox x:Name="TargetComboBox"
+                          Width="200"
+                          FontSize="24"
+                          DisplayMemberPath="Name"
+                          VerticalAlignment="Center"/>
+            </StackPanel>
+
+            <TabControl Grid.Row="1">
+                <TabItem Header="Table">
+                    <DataGrid x:Name="ComparisonDataGrid"
+                              AutoGenerateColumns="True"
+                              IsReadOnly="True"/>
+                </TabItem>
+
+                <TabItem Header="Radar Diagramm">
+                    <Canvas x:Name="RadarChartCanvas"/>
+                </TabItem>
+            </TabControl>
+        </Grid>
+
+        <!-- ПРАВАЯ ЧАСТЬ ЭКРАНА -->
+        <Grid Grid.Column="2" Margin="12,0,0,0">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="*"/>
+            </Grid.RowDefinitions>
+
+            <TextBlock Grid.Row="0"
+                       Text="Categories"
+                       FontWeight="Bold"
+                       FontSize="40"
+                       HorizontalAlignment="Center"
+                       Margin="0,0,0,8"/>
+
+            <TextBox x:Name="CategorySearchBox"
+                     Grid.Row="1"
+                     Padding="6"
+                     Margin="0,0,0,8"
+                     ToolTip="Поиск категории"
+                     TextChanged="CategorySearchBox_TextChanged"/>
+
+            <ListBox x:Name="CategoryListBox"
+                     Grid.Row="2"
+                     HorizontalContentAlignment="Stretch"
+                     ScrollViewer.HorizontalScrollBarVisibility="Disabled"
+                     ScrollViewer.VerticalScrollBarVisibility="Auto"/>
+        </Grid>
     </Grid>
 </Window>
